@@ -99,8 +99,15 @@ Start-BitsTransfer -Source "https://github.com/mercwar/HAVOK/raw/refs/heads/main
 Option 7: WinZip
 
 ```dos
-start "" "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.zip"
+start "" "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe"
 ```
+
+Option 8: WinZip
+
+```bath
+git clone "https://github.com/mercwar/HAVOK/"
+```
+... Then run setup.exe
 
 
 ### 🌐 Option 6: Direct Browser Download (Manual)
