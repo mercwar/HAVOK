@@ -12,7 +12,7 @@
 > **Native 64-bit Windows 3D Starmap & Live Telemetry Client**  
 > Pure C & Win32 APIs • Zero External Runtime Bloat • Real-Time HTTP/JSON Node Exploration
 
-![havok](images/hv4.jpg)
+![havok](images/hv1.jpg)
 
 **HAVOK** is a native 64-bit Windows desktop client built for real-time 3D starmap visualization, spatial node exploration, and live HTTP/JSON data telemetry. Engineered in pure C and Win32 APIs for maximum speed and minimal resource overhead, HAVOK delivers an immediate, responsive interface with zero external runtime bloat.
 
@@ -40,10 +40,22 @@ Choose any of the methods below to download and launch **`setup.exe`** on Window
 
 ![havok](images/hv5.jpg)
 
+###### "<i>I am CVBGOD, and I have given it to you<i>!"
+
+## 🚀 First Launch & Installer Setup
+
+📥 **[Download HAVOK Installer](https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe)**
+
+When you run `setup.exe`, the installer performs the following steps:
+
+* 🔐 **Administrator Prompt:** `setup.exe` requests administrator privileges to deploy files cleanly and register shortcuts.
+* 📦 **Automatic Extraction:** Unpacks the main executable (`havok.exe`) along with `libcurl-x64.dll` and `dc2cjson.dll` into the target installation folder.
+* ▶️ **Launching HAVOK:** Once installation completes, launch `havok.exe` from your **Desktop** shortcut, **Start Menu**, or installation folder.
+
 
 ### Option 1: PowerShell (`irm` — Invoke-RestMethod)
 ```powershell
-irm "[https://github.com](https://github.com)" -OutFile "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
+irm "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -OutFile "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
 ```
 
 Option 2: PowerShell (iwr — Invoke-WebRequest)
@@ -51,7 +63,7 @@ Option 2: PowerShell (iwr — Invoke-WebRequest)
 
 
 ```PowerShell
-iwr -Uri "[https://github.com](https://github.com)" -OutFile "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
+iwr -Uri "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -OutFile "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
 ```
 
 Option 3: Command Prompt (curl.exe — Built into Windows 10/11)
@@ -59,7 +71,7 @@ Option 3: Command Prompt (curl.exe — Built into Windows 10/11)
 
 
 ```DOS
-curl -L "[https://github.com](https://github.com)" -o "%TEMP%\setup.exe" && start "" "%TEMP%\setup.exe"
+curl -L "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -o "%TEMP%\setup.exe" && start "" "%TEMP%\setup.exe"
 ```
 
 Option 4: Command Prompt (bitsadmin)
@@ -67,7 +79,7 @@ Option 4: Command Prompt (bitsadmin)
 
 
 ```DOS
-bitsadmin /transfer "HAVOKSetup" /download /priority high "[https://github.com](https://github.com)" "%TEMP%\setup.exe" && start "" "%TEMP%\setup.exe"
+bitsadmin /transfer "HAVOKSetup" /download /priority high "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" "%TEMP%\setup.exe" && start "" "%TEMP%\setup.exe"
 ```
 
 Option 5: PowerShell (Start-BitsTransfer)
@@ -75,9 +87,27 @@ Option 5: PowerShell (Start-BitsTransfer)
 
 
 ```PowerShell
-Start-BitsTransfer -Source "[https://github.com](https://github.com)" -Destination "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
+Start-BitsTransfer -Source "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -Destination "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
 ```
 
+Option 6: PowerShell (Start-BitsTransfer)
+
+```PowerShell
+Start-BitsTransfer -Source "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -Destination "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
+```
+
+Option 7: WinZip
+
+```dos
+start "" "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe"
+```
+
+Option 8: WinZip
+
+```bath
+git clone "https://github.com/mercwar/HAVOK/"
+```
+... Then run setup.exe
 
 
 ### 🌐 Option 6: Direct Browser Download (Manual)
@@ -89,17 +119,10 @@ Start-BitsTransfer -Source "[https://github.com](https://github.com)" -Destinati
 
 ---
 
-## 🚀 First Launch & Installer Setup
-
-When you run `setup.exe`, the installer performs the following steps:
-
-* 🔐 **Administrator Prompt:** `setup.exe` requests administrator privileges to deploy files cleanly and register shortcuts.
-* 📦 **Automatic Extraction:** Unpacks the main executable (`havok.exe`) along with `libcurl-x64.dll` and `dc2cjson.dll` into the target installation folder.
-* ▶️ **Launching HAVOK:** Once installation completes, launch `havok.exe` from your **Desktop** shortcut, **Start Menu**, or installation folder.
 
 ---
 
-![havok](images/hv1.jpg)
+![havok](images/hv4.jpg)
 
 ## 🖥️ GUI Reference
 
