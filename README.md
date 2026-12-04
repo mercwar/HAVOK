@@ -1,4 +1,3 @@
-# 
 #### ⚙️ HAVOK — End-User Guide & GUI Reference
 ##### 💥 Internet Connector!
 
