@@ -186,25 +186,6 @@ Located at the bottom of the main window:
 
 
 
-```JSON
-{
-  "cluster": "havok-sector-01",
-  "timestamp": "2026-12-04T00:00:00Z",
-  "nodes": [
-    {
-      "id": "node-alpha-01",
-      "label": "Relay Alpha",
-      "state": "active",
-      "pos": { "x": 12.5, "y": -4.0, "z": 28.2 },
-      "links": ["node-beta-02", "node-gamma-03"],
-      "meta": {
-        "latency_ms": 14,
-        "region": "us-east"
-      }
-    }
-  ]
-}
-```
 
 ![havok](images/hv3.jpg)
 
