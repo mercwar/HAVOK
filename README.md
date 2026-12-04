@@ -103,7 +103,7 @@ Option 7: WinZip
 start "" "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe"
 ```
 
-Option 8: WinZip
+Option 8: WinZip HAVOK-Setup-v1.0.0.zip
 
 ```bath
 git clone "https://github.com/mercwar/HAVOK/"
