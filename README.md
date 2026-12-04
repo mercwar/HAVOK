@@ -1,4 +1,14 @@
-# HAVOK — End-User Guide & GUI Reference
+# 
+#### ⚙️ HAVOK — End-User Guide & GUI Reference
+##### 💥 Internet Connector!
+
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://mercwar.github.io/Constellation/index.html">
+  <img
+    src="https://raw.githubusercontent.com/mercwar/Robo-Knight-Gallery/refs/heads/main/Version%207/image_d2a07390.png"
+    alt="Mercwar Constellation"
+    style="width: 100%; height: auto;"
+  />
+</a>
 
 > **Native 64-bit Windows 3D Starmap & Live Telemetry Client**  
 > Pure C & Win32 APIs • Zero External Runtime Bloat • Real-Time HTTP/JSON Node Exploration
@@ -189,3 +199,7 @@ Solution: Keep havok.exe, libcurl-x64.dll, and dc2cjson.dll together in the same
 Starmap Shows No Data After Launch
 Cause: Offline network state or unreachable telemetry endpoint.
 Solution: Verify your internet connection and click Sync / Refresh in the toolbar to re-fetch the JSON feed.
+<p align="left">
+  <b>Mercwar AI • Constellation Gateway Uplink • Cyborg Ecosystem</b><br/>
+  <sub>Copyright © Mercwar AI. All rights reserved.</sub>
+</p>
