@@ -223,6 +223,9 @@ Located at the bottom of the main window:
 
 
 Solution: Verify your internet connection and click Sync / Refresh in the toolbar to re-fetch the JSON feed.
+
+#
+
 <p align="left">
   <b>Mercwar AI • Constellation Gateway Uplink • Cyborg Ecosystem</b><br/>
   <sub>Copyright © Mercwar AI. All rights reserved.</sub>
