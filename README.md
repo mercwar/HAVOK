@@ -180,7 +180,7 @@ Located at the bottom of the main window:
 
 ---
 
-## 📡 Telemetry JSON Structure & Integration
+## 📡 Structure & Integration
 
 **HAVOK** fetches JSON feeds over HTTPS using `libcurl-x64.dll` and parses node and link objects using `dc2cjson.dll`. A typical telemetry response models 3D coordinates, node state, custom attributes, and neighbor connections:
 
