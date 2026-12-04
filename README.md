@@ -44,8 +44,6 @@ Choose any of the methods below to download and launch **`setup.exe`** on Window
 
 ## 🚀 First Launch & Installer Setup
 
-📥 **[Download HAVOK Installer](https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe)**
-
 When you run `setup.exe`, the installer performs the following steps:
 
 * 🔐 **Administrator Prompt:** `setup.exe` requests administrator privileges to deploy files cleanly and register shortcuts.
@@ -53,7 +51,10 @@ When you run `setup.exe`, the installer performs the following steps:
 * ▶️ **Launching HAVOK:** Once installation completes, launch `havok.exe` from your **Desktop** shortcut, **Start Menu**, or installation folder.
 
 
-### Option 1: PowerShell (`irm` — Invoke-RestMethod)
+### Option 1: PowerShell 
+
+✅  Best Win11 Option
+
 ```powershell
 irm "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -OutFile "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
 ```
@@ -107,7 +108,9 @@ Option 8: WinZip
 ```bath
 git clone "https://github.com/mercwar/HAVOK/"
 ```
+
 ... Then run setup.exe
+
 
 
 ### 🌐 Option 6: Direct Browser Download (Manual)
