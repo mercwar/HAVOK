@@ -1,0 +1,6 @@
+#include <windows.h>
+
+/* Environment & Configuration Resources */
+201 RCDATA "havok.ini"
+202 RCDATA "havok_env.bat"
+203 RCDATA "havok_env.reg"

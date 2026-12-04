@@ -1,0 +1,12 @@
+#include <windows.h>
+
+1 ICON  "favicon.ico"
+
+
+101 RCDATA "havok.exe"
+102 RCDATA "libcurl-x64.dll"
+104 RCDATA "dc2cjson.dll"
+/* Optional: place vc_redist.x64.exe in project root and uncomment below */
+/* 103 RCDATA "vc_redist.x64.exe" */
+
+#include "env_config.rc"

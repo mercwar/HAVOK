@@ -1,0 +1,51 @@
+// ============================================================================
+// RESOURCE IDENTIFIER MANIFEST MATRIX :: HAVOK / MERCWAR AI SUITE
+// ============================================================================
+
+#include <winres.h>
+#include "resource.h"
+
+// 1. APPLICATION VISUAL ICON MAPPING
+IDI_APP_ICON ICON "favicon.ico"
+
+// 2. OFFICIAL WINDOWS FILE VERSIONING INFRASTRUCTURE
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    1,1,0,0
+ PRODUCTVERSION 1,1,0,0
+ FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
+#ifdef _DEBUG
+ FILEFLAGS      VS_FF_DEBUG
+#else
+ FILEFLAGS      0x0L
+#endif
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_APP
+ FILESUBTYPE    0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "Mercwar AI\0"
+            VALUE "FileDescription",  "HAVOK 3D Tactical StarMap & Trade Interface\0"
+            VALUE "FileVersion",      "1.1.0.0\0"
+            VALUE "InternalName",     "havok\0"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 Joseph Michael Catalano, Mercwar AI. All rights reserved.\0"
+            VALUE "OriginalFilename", "havok.exe\0"
+            VALUE "ProductName",      "HAVOK Mercwar AI Tactical StarMap Suite\0"
+            VALUE "ProductVersion",   "1.1\0"
+            VALUE "Comments",         "3D Tactical StarMap, Comms & RSS Trade interface for Microsoft Windows 11.\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+// 3. SESSION & DUPLICATE GUARD STRINGS
+STRINGTABLE
+BEGIN
+    IDS_LOGOUT_EXPORT_WIPE_MSG "Remember to export and wipe your username before you log out."
+    IDS_DUPLICATE_ENTRY_MSG      "Duplicate entry rejected: that username or item already exists."
+END

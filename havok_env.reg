@@ -1,0 +1,20 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\HAVOK]
+"InstallDir"="{{INSTALL_DIR}}"
+"Executable"="{{EXE_PATH}}"
+"IniFile"="{{INSTALL_DIR}}\\havok.ini"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\havok_win64.exe]
+@="{{EXE_PATH}}"
+"Path"="{{INSTALL_DIR}}"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\havok]
+@="URL:HAVOK StarMap Protocol"
+"URL Protocol"=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\havok\DefaultIcon]
+@="{{EXE_PATH}},0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\havok\shell\open\command]
+@="\"{{EXE_PATH}}\" \"%1\""
