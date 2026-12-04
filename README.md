@@ -53,7 +53,7 @@ When you run `setup.exe`, the installer performs the following steps:
 
 ### Option 1: PowerShell 
 
-✅  Best Win11 Option
+##### ✅  Best Win11 Option - Instantly downloads and install on any Windows Computer
 
 ```powershell
 irm "https://github.com/mercwar/HAVOK/raw/refs/heads/main/setup.exe" -OutFile "$env:TEMP\setup.exe"; Start-Process "$env:TEMP\setup.exe" -Verb RunAs
