@@ -70,6 +70,9 @@
     <loc>https://github.com/mercwar/HAVOK/blob/main/LICENSE</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/HAVOK/blob/main/_config.yml</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/HAVOK/blob/main/installer.rc</loc>
   </url>
   <url>
@@ -80,6 +83,9 @@
   </url>
   <url>
     <loc>https://github.com/mercwar/HAVOK/blob/main/http_client.c</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/HAVOK/blob/main/.gitmodules</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/HAVOK/blob/main/build/starmap_3d.obj</loc>
